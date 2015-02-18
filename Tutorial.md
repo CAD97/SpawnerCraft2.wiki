@@ -1,1 +1,1 @@
-[![SpawnerCraft tut](http://img.youtube.com/vi/PbtIB07YVpU/0.jpg)](https://www.youtube.com/watch‌​?v=PbtIB07YVpU)
+[![SpawnerCraft tut](http://img.youtube.com/vi/PbtIB07YVpU/0.jpg)](https://www.youtube.com/watch?v=PbtIB07YVpU)
